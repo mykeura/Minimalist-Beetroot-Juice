@@ -4,7 +4,7 @@ A minimal Chrome theme in a calm, dusty-rose palette, by Miguel Euraque.
 
 The frame and buttons sit in a soft dusty rose, the toolbar and new tab page fade into a pale blush, and the text stays a warm gray. It reads like a quiet, earthy red rather than a loud pink.
 
-![Minimalist Beetroot Juice Theme Preview](images/preview.png)
+![Minimalist Beetroot Juice Theme Preview](images/preview.jpg)
 
 ![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg?style=flat-square)
 
