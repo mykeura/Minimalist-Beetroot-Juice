@@ -6,7 +6,7 @@ The frame and buttons sit in a soft dusty rose, the toolbar and new tab page fad
 
 ![Minimalist Beetroot Juice Theme Preview](images/preview.png)
 
-![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)
+![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg?style=flat-square)
 
 ## Features
 
@@ -27,3 +27,9 @@ The frame and buttons sit in a soft dusty rose, the toolbar and new tab page fad
 1. Clone this repository.
 2. Open `chrome://extensions` and turn on Developer mode.
 3. Click **Load unpacked** and select the theme folder.
+
+## License
+
+Minimalist Beetroot Juice is released under the GNU General Public License, version 3 (GPL-3.0-only). You may use, study, share and modify it, and any distributed derivative must stay under the same license and keep the copyright notice. It comes with no warranty. See [LICENSE](LICENSE) for the full terms.
+
+Copyright (C) 2024-2026 Miguel Euraque.
