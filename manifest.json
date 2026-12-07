@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "version": "2.6.1",
+  "version": "2.6.2",
   "name": "Minimalist Beetroot Juice",
-  "description": "Minimalist Beetroot Juice by mykeura",
+  "description": "A minimal Chrome theme: muted rose frame and buttons, pale blush surfaces, warm gray text.",
   "author": "Miguel Euraque",
   "theme": {
     "colors": {
